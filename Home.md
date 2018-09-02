@@ -7,7 +7,7 @@ Actuellement, seul les jeux de Game Boy original sont supportés, et pas ceux de
 L'émulateur est encore au stade Alpha alors même si il est censé être stable, vous pouvez rencontrez quelques crash ou des pertes de données. Il est dont conseillé de mettre vos fichiers important dans la mémoire Archive avant de lancer l'émulateur.
 
 # Sommaire : 
- * **[Fonctionnalités](https://github.com/D5xyder/TI-Boy-CE/wiki/Home/_edit#fonctionnalit%C3%A9s-)**
+ * **[Fonctionnalités](https://github.com/D5xyder/TI-Boy-CE/wiki#fonctionnalit%C3%A9s-)**
 
 ## Fonctionnalités : 
 * Émule le hardware de la Game Boy original (sauf l'audio et le linking)
