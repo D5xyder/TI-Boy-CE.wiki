@@ -9,7 +9,7 @@ L'émulateur est encore au stade Alpha alors même si il est censé être stable
 # Sommaire : 
  * **[Fonctionnalités](https://github.com/D5xyder/TI-Boy-CE/wiki#fonctionnalit%C3%A9s-)**
  * **[Comment convertir les fichiers ROM](https://github.com/D5xyder/TI-Boy-CE/wiki#comment-convertir-les-fichiers-rom-)**
- * **[Transfert des fichiers dans la calculatrice](https://github.com/D5xyder/TI-Boy-CE/wiki#transfert-des-fichiers-dans-la-calculatrice-)
+ * **[Transfert des fichiers dans la calculatrice](https://github.com/D5xyder/TI-Boy-CE/wiki#transfert-des-fichiers-dans-la-calculatrice-)**
 
 ## Fonctionnalités : 
 * Émule le hardware de la Game Boy original (sauf l'audio et le linking)
